@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Music Animation Machine For You</title>
+<link rel="shortcut icon" href="https://www.musanim.com/mamicon.ico">
+<!-- Styled like musanim.com's own pages (e.g. /HowTo/): the browser's default serif text, black
+     on a light grey panel inside a darker grey border, default link colors. -->
+<style>
+  body { margin: 0 6px; background: #737373; color: #000; }
+  .band { height: 12px; }
+  .panel { background: #d0d0d0; padding: 6px 6px 24px; }
+  h3 { margin-top: 12px; }
+  h4 { margin: 32px 0 0; font-size: 1em; }
+  h5 { margin: 20px 0 0; font-size: 1em; font-style: italic; font-weight: normal; }
+  .go { font-size: 1.15em; font-weight: bold; }
+  table.displays { border-collapse: collapse; }
+  table.displays td { vertical-align: top; padding: 3px 12px 3px 0; }
+  table.displays td:first-child { white-space: nowrap; font-weight: bold; }
+  .sample { margin: 6px 0 0; }
+  dt { font-weight: bold; margin-top: 8px; }
+  /* DRAFT: marks text still to be filled in; remove before upload */
+  .todo { background: #ff6; }
+</style>
+</head>
+<body>
+<div class="band"></div>
+<div class="panel">
+
+<h3>Music Animation Machine For You</h3>
+
+<p><i>Now anyone can turn music into an animated graphical score, and make a video of it.</i></p>
+
+<p class="go"><a href="app/">Start MAM4U</a></p>
+
+<h4>What it is</h4>
+<p>MAM4U makes the kind of animated graphical scores you see in my Music Animation Machine videos
+on YouTube. Give it a MIDI file of a piece, choose one of its twelve displays and adjust how it
+looks, and watch it while the music plays. When you like what you see, export it as an MP4 video
+with sound, ready to post or share.</p>
+<p>The twelve displays are the original 1985 bar-graph display and eleven others from the MAM
+Player I published in 2006. The sound can come from the built-in synthesizer, or from a recording
+of the piece.</p>
+<p>MAM4U runs in your web browser; there is nothing to install. Your files stay on your computer:
+nothing is uploaded anywhere.</p>
+
+<h4 id="need">What you need</h4>
+<p><b>A computer</b> (not a phone) with a current version of Chrome, Edge, Safari or Firefox.
+Chrome and Edge work best: they can save a file back to the folder it came from, and reopen your
+audio file on your next visit. In Safari and Firefox, files you save go to your Downloads folder.</p>
+<p><b>A MIDI file</b> of the music. Here are some places to look:</p>
+<ul>
+  <li><a href="https://www.classicalarchives.com/midi.html">Classical Archives</a>: a large
+      collection of classical MIDI files.</li>
+  <li><a href="https://www.kunstderfuge.com/">Kunst der Fuge</a>: thousands of classical MIDI
+      files; a few free downloads a day, more with a membership.</li>
+  <li><a href="http://www.piano-midi.de/">Classical Piano Midi Page</a>: Bernd Krueger's
+      expressive performances of piano music, free under a Creative Commons license.</li>
+  <li><a href="https://www.mutopiaproject.org/">Mutopia Project</a>: free scores of
+      public-domain music, most with MIDI files.</li>
+</ul>
+<p>You can also make your own: music notation programs such as
+<a href="https://musescore.org/">MuseScore</a> (free) can save a score as a MIDI file. If you
+plan to post a video, check the terms of use for the files you choose. For more sources, see my
+<a href="https://www.musanim.com/Resources/">Resources</a> page.</p>
+
+<h4>Getting started</h4>
+<ol>
+  <li>Get a MIDI file (see <a href="#need">What you need</a>, above).</li>
+  <li><a href="app/">Start MAM4U</a>. Click <b>Open MIDI…</b> (or drag a file onto the window)
+      and choose your MIDI file.</li>
+  <li>Choose the display with <b>Type</b>, at the top of the Display panel (see
+      <a href="#displays">The displays</a>, below).</li>
+  <li>Click <b>Play</b>. The first time, there's a short wait while the sound is prepared.</li>
+  <li>To hear a recording instead: under <b>Sound</b>, choose <b>My audio file</b>, click
+      <b>Choose audio…</b> and pick a recording of the piece (see
+      <a href="#recording">Using a recording</a>, below).</li>
+  <li>To make a video: open <b>Export video</b> and click <b>Export MP4</b>.</li>
+</ol>
+<p>Drag the picture left or right to move through the piece, or use the slider below it.
+MAM4U remembers the last piece you opened and where you were in it.</p>
+
+<h4 id="displays">The displays</h4>
+<p>The displays fall into groups, according to what they show you about the music.</p>
+<!-- sample files not ready yet
+<p>The displays fall into groups, according to what they show you about the music. Each group
+comes with a sample piece that suits it, in three files: the <b>MIDI</b> file; an <b>audio</b>
+recording made from it; and a <b>.mamx</b> file, which is the MIDI file plus my settings for the
+piece (its key and part colors). You can open either the MIDI or the .mamx file.</p>
+-->
+
+<h5>The original</h5>
+<table class="displays">
+  <tr><td>MAM 1985</td><td>The original Music Animation Machine display. Each note is a bar:
+      pitch goes up and down, and time scrolls from right to left past the "now" line in the
+      middle. Notes light up while they sound.</td></tr>
+</table>
+<!-- sample files not ready yet
+<p class="sample"><b>Sample:</b> <span class="todo">Bach: Fugue [which]</span>, from the original
+1985 Music Animation Machine.
+<a href="files/Bach-Fugue.mid" download>MIDI</a> ·
+<a href="files/Bach-Fugue.mp3" download>audio</a> ·
+<a href="files/Bach-Fugue.mamx" download>.mamx</a></p>
+-->
+
+<h5>Following the voices</h5>
+<table class="displays">
+  <tr><td>LINES</td><td>Each note is a circle at its start, and the notes of each part are
+      joined by lines, so you can follow each voice.</td></tr>
+  <tr><td>BALLS</td><td>Like LINES, plus a ball on the now line for each sounding note, sliding
+      toward that part's next note.</td></tr>
+  <tr><td>WEDGES</td><td>Each sounding note draws a wedge from the now line toward its part's
+      next note.</td></tr>
+</table>
+<!-- sample files not ready yet
+<p class="sample"><b>Sample:</b> Debussy: Arabesque No. 1.
+<a href="files/Debussy-Arabesque1.mid" download>MIDI</a> ·
+<a href="files/Debussy-Arabesque1.mp3" download>audio</a> ·
+<a href="files/Debussy-Arabesque1.mamx" download>.mamx</a></p>
+-->
+
+<h5>Seeing the intervals</h5>
+<table class="displays">
+  <tr><td>YARN</td><td>The last few seconds of notes as diamonds, with now at the right edge.
+      Notes that sound together are joined by lines colored by their interval.</td></tr>
+</table>
+<!-- sample files not ready yet
+<p class="sample"><b>Sample:</b> <span class="todo">Chopin: Nocturne [which]</span>.
+<a href="files/Chopin-Nocturne.mid" download>MIDI</a> ·
+<a href="files/Chopin-Nocturne.mp3" download>audio</a> ·
+<a href="files/Chopin-Nocturne.mamx" download>.mamx</a></p>
+-->
+
+<h5>Intervals and chords on the circle of fifths</h5>
+<table class="displays">
+  <tr><td>WHEEL</td><td>Twelve wedges around the circle of fifths, with the tonic at the top.
+      A wedge lights up when its pitch class sounds; the inner rings flash with the notes and the
+      outer rings remember the last few seconds.</td></tr>
+  <tr><td>DYAD</td><td>The twelve pitch classes around the circle of fifths. Every pair that
+      sounds together is joined by a line colored by the interval between them.</td></tr>
+</table>
+<!-- sample files not ready yet
+<p class="sample"><b>Sample:</b> a demonstration that plays various intervals and chords, so you
+can see the shape each one makes.
+<a href="files/Intervals-and-chords.mid" download>MIDI</a> ·
+<a href="files/Intervals-and-chords.mp3" download>audio</a> ·
+<a href="files/Intervals-and-chords.mamx" download>.mamx</a></p>
+-->
+
+<h5>Following the key</h5>
+<p>These displays track the music's tonal center as it moves, so you can see it change key.</p>
+<table class="displays">
+  <tr><td>TONALITY STAFF</td><td>Twelve staff lines, one per pitch class, continually rearranged
+      so the current tonal center stays in the middle.</td></tr>
+  <tr><td>COMPASS</td><td>Each sounding note is a spoke pointing to its place on the circle of
+      fifths; the whole display turns so that the tonal center points down.</td></tr>
+  <tr><td>COMPASS+BARS</td><td>A bar-graph display that ends at the now line, where each
+      sounding note sprouts a compass spoke.</td></tr>
+  <tr><td>LATTICE</td><td>A hexagonal grid of pitch classes (fifths across, thirds on the
+      diagonals), labeled by scale degree. Sounding notes light up, and the grid drifts to keep
+      the music in the middle.</td></tr>
+</table>
+<!-- sample files not ready yet
+<p class="sample"><b>Sample:</b> <span class="todo">[a piece that modulates in an obvious way]</span>.
+<a href="files/Modulating.mid" download>MIDI</a> ·
+<a href="files/Modulating.mp3" download>audio</a> ·
+<a href="files/Modulating.mamx" download>.mamx</a></p>
+-->
+
+<h5>Telling the parts apart</h5>
+<table class="displays">
+  <tr><td>SHAPES</td><td>Each part has its own shape, which appears when a note starts and
+      grows and brightens as it recedes into the past.</td></tr>
+</table>
+<!-- sample files not ready yet
+<p class="sample"><b>Sample:</b> <span class="todo">[piece]</span>.
+<a href="files/Shapes-sample.mid" download>MIDI</a> ·
+<a href="files/Shapes-sample.mp3" download>audio</a> ·
+<a href="files/Shapes-sample.mamx" download>.mamx</a></p>
+-->
+
+<h4>The controls</h4>
+<p>Controls that can't change the current display are grayed out.</p>
+<dl>
+  <dt>Display</dt>
+  <dd><b>Duration visible</b>: how many seconds of music fit across the screen.
+      <b>Padding at start</b> and <b>Padding at end</b>: extra seconds before the first note and
+      after the last one, in the player and in the exported video. The end padding starts at half
+      the duration visible, so the last notes have time to scroll off.
+      <b>Note height</b> and <b>Line width</b>: the size of notes and lines.
+      <b>Tonality tracking</b>: how quickly the key-following displays (TONALITY STAFF, COMPASS,
+      COMPASS+BARS, LATTICE) follow changes of key; 1 is the speed of the 2006 MAM Player.
+      <b>Now line</b> and <b>Start lines</b>: guide lines.
+      <b>Color by</b>: color notes by part, or by pitch class (their place in the key).
+      <b>Brightness</b>: makes the colors brighter (0 is how the 2006 MAM Player drew them).
+      <b>Tonic</b>: the key note, which the pitch-class colors and the key-following displays
+      are based on. <b>Invert light/dark</b>: swaps the light and dark versions of the colors.</dd>
+  <dt>Parts</dt>
+  <dd>One row per part: the eye shows or hides the part, the speaker mutes it, and the color
+      swatch sets its color.</dd>
+  <dt>Sound</dt>
+  <dd><b>Piano only</b> (the default) plays every part on a piano; it loads quickly.
+      <b>Complete SoundFont</b> plays each part on its own instrument, but is a 32 MB download
+      the first time you choose it. <b>Other SoundFont…</b> lets you use your own .sf2 or .sf3
+      file. <b>My audio file</b> plays a recording instead (see below).</dd>
+  <dt>Export video</dt>
+  <dd>Choose the size and frame rate, then click <b>Export MP4</b>. The
+      video shows the current display with its current settings, with the sound you chose.</dd>
+</dl>
+
+<h4>Saving your settings</h4>
+<p>The tonic, the part colors, and which parts are hidden or muted belong to the piece. When you
+change them, "settings not saved" appears after the piece's name; <b>Save .mamx</b> saves the
+piece and its settings as a .mamx file, which you can open again later. (The 2006 MAM Player
+can open these files too.) Other choices, such as the display type, are remembered by your
+browser and apply to every piece.</p>
+
+<h4 id="recording">Using a recording</h4>
+<p>The picture always comes from the MIDI file, but you can hear a recording instead of the
+built-in sound: choose <b>My audio file</b>, then click <b>Choose audio…</b> and pick the file.
+The recording has to follow the MIDI file's timing exactly (for example, a recording made from
+that MIDI file); if it starts a little earlier or later, use <b>Offset</b> to line them up.</p>
+
+<h4>Credits</h4>
+<p>Sound: the <a href="https://www.schristiancollins.com/generaluser.php">GeneralUser GS</a>
+SoundFont by S. Christian Collins, played by
+<a href="https://github.com/spessasus/spessasynth_core">spessasynth_core</a>.<br>
+Video files are written with <a href="https://github.com/Vanilagy/mp4-muxer">mp4-muxer</a>.</p>
+<h4 id="yours">Making it do what you want</h4>
+<p>MAM4U is a demonstration of an idea, not a product, and I&rsquo;m not planning to add features
+to it. If it doesn&rsquo;t do what you want, you can change it yourself. The whole program is this
+web page and the JavaScript files behind it, and they&rsquo;re all in a public repository at
+<a href="https://github.com/musanim/MAM4U">github.com/musanim/MAM4U</a>, free to use and change
+under the MIT license. With an AI coding assistant such as Claude Code, you can get the files,
+describe the change you want (a new display, a different color scheme, a different way of
+handling the timing), and run your own version on your own computer or website. You don&rsquo;t
+need to be a programmer.</p>
+<p>For questions, and to show others what you&rsquo;ve made, use the repository&rsquo;s
+<a href="https://github.com/musanim/MAM4U/discussions">Discussions</a> (a free GitHub account
+lets you post). It&rsquo;s a place for users to help each other; I read it now and then, but
+I can&rsquo;t promise to answer.</p>
+<p>For more about the Music Animation Machine, see <a href="https://www.musanim.com/">musanim.com</a>.</p>
+
+</div>
+</body>
+</html>

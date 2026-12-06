@@ -1,0 +1,11 @@
+# For Apache (TigerTech). Browsers check the page and its scripts for changes on every visit --
+# a quick "not modified" reply when nothing changed -- so a new upload reaches everyone at once.
+# The SoundFonts never change (a new one gets a new file name), so browsers keep them a month.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|js|css)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(sf2|sf3)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+</IfModule>
